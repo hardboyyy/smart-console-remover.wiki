@@ -9,7 +9,7 @@
 🔹 **Console Removal**  
 ✅ Remove `console.log`, `console.warn`, `console.error`, etc.  
 ✅ Support for JavaScript & TypeScript  
- - Show counts of removal logs.
+✅ Show counts of removal logs.
 
 🔹 **Selective Removal**  
 - Option to remove specific types of console logs  
