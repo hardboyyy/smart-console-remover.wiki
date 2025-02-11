@@ -7,8 +7,8 @@
 
  🛠 **Phase 2: Core Features**  
 🔹 **Console Removal**  
-- Remove `console.log`, `console.warn`, `console.error`, etc.  
-- Support for JavaScript & TypeScript  
+✅ Remove `console.log`, `console.warn`, `console.error`, etc.  
+✅ Support for JavaScript & TypeScript  
 
 🔹 **Selective Removal**  
 - Option to remove specific types of console logs  
@@ -16,7 +16,7 @@
 
 
  🚀 **Phase 3: Advanced Features**  
-🔹 **Auto Cleanup on Save** *(In Progress)*  
+🔹 **Auto Cleanup on Save**  
 🔹 **Workspace-Wide Removal**  
 🔹 **Undo & Preview Before Removal**  
 🔹 **Exclude Files & Folders in Settings**  
