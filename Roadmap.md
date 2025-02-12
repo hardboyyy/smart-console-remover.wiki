@@ -10,14 +10,12 @@
 ✅ Remove `console.log`, `console.warn`, `console.error`, etc.  
 ✅ Support for JavaScript & TypeScript  
 ✅ Show counts of removal logs.
- - Option to comment/uncomment the console log.
 
 
  🚀 **Phase 3: Advanced Features**  
-🔹 **Auto Cleanup on Save**  
+🔹 **Option to comment/uncomment the console log**  
 🔹 **Workspace-Wide Removal**  
-🔹 **Undo & Preview Before Removal**  
-🔹 **Exclude Files & Folders in Settings**  
+🔹 **Undo & Preview Before Removal** 
 
 
 🏆 **Phase 4: Optimization & Release**  
