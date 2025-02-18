@@ -13,13 +13,14 @@
 
 
  🚀 **Phase 3: Advanced Features**  
-🔹 **Option to comment/uncomment the console log**  
+✅ **Option to comment/uncomment the console log**  
 🔹 **Workspace-Wide Removal**  
+🔹 **Before committing to git, give alert to comment logs
 🔹 **Undo & Preview Before Removal** 
 
 
 🏆 **Phase 4: Optimization & Release**  
-🔹 **Testing & Performance Improvements**  
-🔹 **Publish on VS Code Marketplace**  
-🔹 **Create GitHub Actions for CI/CD**  
-🔹 **Promote & Gather Feedback**  
+✅  **Testing & Performance Improvements**  
+✅  **Publish on VS Code Marketplace**  
+✅  **Create GitHub Actions for CI/CD**  
+✅  **Promote & Gather Feedback**  
